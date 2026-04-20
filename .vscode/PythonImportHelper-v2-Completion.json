@@ -1,0 +1,200 @@
+[
+    {
+        "label": "tkinter",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "clear_all",
+        "kind": 2,
+        "importPath": "calculator",
+        "description": "calculator",
+        "peekOfCode": "def clear_all():\n    global A, B, operator\n    A = \"0\"\n    operator = None\n    B = None\ndef remove_zero_decimal(num):\n    if num % 1 == 0:\n        num = int(num)\n        return str(num)\ndef button_clicked(value):",
+        "detail": "calculator",
+        "documentation": {}
+    },
+    {
+        "label": "remove_zero_decimal",
+        "kind": 2,
+        "importPath": "calculator",
+        "description": "calculator",
+        "peekOfCode": "def remove_zero_decimal(num):\n    if num % 1 == 0:\n        num = int(num)\n        return str(num)\ndef button_clicked(value):\n     global right_symbols, top_symbols, label, A, B, operator\n     if value in right_symbols:\n         if value == \"=\":\n             if A is not None and operator is not None:\n                 B = label[\"text\"]",
+        "detail": "calculator",
+        "documentation": {}
+    },
+    {
+        "label": "button_clicked",
+        "kind": 2,
+        "importPath": "calculator",
+        "description": "calculator",
+        "peekOfCode": "def button_clicked(value):\n     global right_symbols, top_symbols, label, A, B, operator\n     if value in right_symbols:\n         if value == \"=\":\n             if A is not None and operator is not None:\n                 B = label[\"text\"]\n                 numA = float(A)\n                 numB = float(B)\n                 if operator == \"+\":\n                     label[\"text\"] = remove_zero_decimal(numA + numB)",
+        "detail": "calculator",
+        "documentation": {}
+    },
+    {
+        "label": "right_symbols",
+        "kind": 5,
+        "importPath": "calculator",
+        "description": "calculator",
+        "peekOfCode": "right_symbols = [\"÷\",\"*\",\"-\",\"+\",\"=\"]\ntop_symbols = [\"AC\",\"+/-\",\"%\"]\nrow_count = len(button_values)#5\ncolumn_count = len(button_values[0])#4\ncolor_light_gray = \"#D4D4D2\"\ncolor_black = \"#1C1C1C\"\ncolor_dark_gray =\"#505050\"\ncolor_orange =\"#FF9500\"\ncolor_white =\"white\"\n#window setup",
+        "detail": "calculator",
+        "documentation": {}
+    },
+    {
+        "label": "top_symbols",
+        "kind": 5,
+        "importPath": "calculator",
+        "description": "calculator",
+        "peekOfCode": "top_symbols = [\"AC\",\"+/-\",\"%\"]\nrow_count = len(button_values)#5\ncolumn_count = len(button_values[0])#4\ncolor_light_gray = \"#D4D4D2\"\ncolor_black = \"#1C1C1C\"\ncolor_dark_gray =\"#505050\"\ncolor_orange =\"#FF9500\"\ncolor_white =\"white\"\n#window setup\nwindow = tkinter.Tk()",
+        "detail": "calculator",
+        "documentation": {}
+    },
+    {
+        "label": "row_count",
+        "kind": 5,
+        "importPath": "calculator",
+        "description": "calculator",
+        "peekOfCode": "row_count = len(button_values)#5\ncolumn_count = len(button_values[0])#4\ncolor_light_gray = \"#D4D4D2\"\ncolor_black = \"#1C1C1C\"\ncolor_dark_gray =\"#505050\"\ncolor_orange =\"#FF9500\"\ncolor_white =\"white\"\n#window setup\nwindow = tkinter.Tk()\nwindow.title(\"calculator\")",
+        "detail": "calculator",
+        "documentation": {}
+    },
+    {
+        "label": "column_count",
+        "kind": 5,
+        "importPath": "calculator",
+        "description": "calculator",
+        "peekOfCode": "column_count = len(button_values[0])#4\ncolor_light_gray = \"#D4D4D2\"\ncolor_black = \"#1C1C1C\"\ncolor_dark_gray =\"#505050\"\ncolor_orange =\"#FF9500\"\ncolor_white =\"white\"\n#window setup\nwindow = tkinter.Tk()\nwindow.title(\"calculator\")\nwindow.resizable(False, False)",
+        "detail": "calculator",
+        "documentation": {}
+    },
+    {
+        "label": "color_light_gray",
+        "kind": 5,
+        "importPath": "calculator",
+        "description": "calculator",
+        "peekOfCode": "color_light_gray = \"#D4D4D2\"\ncolor_black = \"#1C1C1C\"\ncolor_dark_gray =\"#505050\"\ncolor_orange =\"#FF9500\"\ncolor_white =\"white\"\n#window setup\nwindow = tkinter.Tk()\nwindow.title(\"calculator\")\nwindow.resizable(False, False)\nframe = tkinter.Frame(window)",
+        "detail": "calculator",
+        "documentation": {}
+    },
+    {
+        "label": "color_black",
+        "kind": 5,
+        "importPath": "calculator",
+        "description": "calculator",
+        "peekOfCode": "color_black = \"#1C1C1C\"\ncolor_dark_gray =\"#505050\"\ncolor_orange =\"#FF9500\"\ncolor_white =\"white\"\n#window setup\nwindow = tkinter.Tk()\nwindow.title(\"calculator\")\nwindow.resizable(False, False)\nframe = tkinter.Frame(window)\nlabel = tkinter.Label(frame, text=\"0\", font=(\"Arial\", 45), background=color_black,",
+        "detail": "calculator",
+        "documentation": {}
+    },
+    {
+        "label": "window",
+        "kind": 5,
+        "importPath": "calculator",
+        "description": "calculator",
+        "peekOfCode": "window = tkinter.Tk()\nwindow.title(\"calculator\")\nwindow.resizable(False, False)\nframe = tkinter.Frame(window)\nlabel = tkinter.Label(frame, text=\"0\", font=(\"Arial\", 45), background=color_black,\n                      foreground=color_white, anchor=\"e\", width=column_count)\nlabel.grid(row=0, column=0, columnspan=column_count, sticky=\"we\")\nfor row in range(row_count):\n    for column in range(column_count):\n        value = button_values[row][column]",
+        "detail": "calculator",
+        "documentation": {}
+    },
+    {
+        "label": "frame",
+        "kind": 5,
+        "importPath": "calculator",
+        "description": "calculator",
+        "peekOfCode": "frame = tkinter.Frame(window)\nlabel = tkinter.Label(frame, text=\"0\", font=(\"Arial\", 45), background=color_black,\n                      foreground=color_white, anchor=\"e\", width=column_count)\nlabel.grid(row=0, column=0, columnspan=column_count, sticky=\"we\")\nfor row in range(row_count):\n    for column in range(column_count):\n        value = button_values[row][column]\n        button = tkinter.Button(frame, text=value, font=(\"Arial\", 30),\n                                width=column_count-1, height=1,\n                                command=lambda value=value: button_clicked(value))",
+        "detail": "calculator",
+        "documentation": {}
+    },
+    {
+        "label": "label",
+        "kind": 5,
+        "importPath": "calculator",
+        "description": "calculator",
+        "peekOfCode": "label = tkinter.Label(frame, text=\"0\", font=(\"Arial\", 45), background=color_black,\n                      foreground=color_white, anchor=\"e\", width=column_count)\nlabel.grid(row=0, column=0, columnspan=column_count, sticky=\"we\")\nfor row in range(row_count):\n    for column in range(column_count):\n        value = button_values[row][column]\n        button = tkinter.Button(frame, text=value, font=(\"Arial\", 30),\n                                width=column_count-1, height=1,\n                                command=lambda value=value: button_clicked(value))\n        if value in top_symbols:",
+        "detail": "calculator",
+        "documentation": {}
+    },
+    {
+        "label": "A",
+        "kind": 5,
+        "importPath": "calculator",
+        "description": "calculator",
+        "peekOfCode": "A = \"0\"\noperator = None\nB = None\ndef clear_all():\n    global A, B, operator\n    A = \"0\"\n    operator = None\n    B = None\ndef remove_zero_decimal(num):\n    if num % 1 == 0:",
+        "detail": "calculator",
+        "documentation": {}
+    },
+    {
+        "label": "operator",
+        "kind": 5,
+        "importPath": "calculator",
+        "description": "calculator",
+        "peekOfCode": "operator = None\nB = None\ndef clear_all():\n    global A, B, operator\n    A = \"0\"\n    operator = None\n    B = None\ndef remove_zero_decimal(num):\n    if num % 1 == 0:\n        num = int(num)",
+        "detail": "calculator",
+        "documentation": {}
+    },
+    {
+        "label": "B",
+        "kind": 5,
+        "importPath": "calculator",
+        "description": "calculator",
+        "peekOfCode": "B = None\ndef clear_all():\n    global A, B, operator\n    A = \"0\"\n    operator = None\n    B = None\ndef remove_zero_decimal(num):\n    if num % 1 == 0:\n        num = int(num)\n        return str(num)",
+        "detail": "calculator",
+        "documentation": {}
+    },
+    {
+        "label": "window_width",
+        "kind": 5,
+        "importPath": "calculator",
+        "description": "calculator",
+        "peekOfCode": "window_width = window.winfo_width()\nwindow_height = window.winfo_height()\nscreen_width = window.winfo_screenwidth()\nscreen_height = window.winfo_screenheight()\nwindow_x = int ((screen_width/2) - (window_width/2))\nwindow_y = int((screen_height/2) - (window_height/2))\n#format \"(w)x(h)+(x)+(y)\"\nwindow.geometry(f\"{window_width}x{window_height}+{window_x}+{window_y}\")\nwindow.mainloop()",
+        "detail": "calculator",
+        "documentation": {}
+    },
+    {
+        "label": "window_height",
+        "kind": 5,
+        "importPath": "calculator",
+        "description": "calculator",
+        "peekOfCode": "window_height = window.winfo_height()\nscreen_width = window.winfo_screenwidth()\nscreen_height = window.winfo_screenheight()\nwindow_x = int ((screen_width/2) - (window_width/2))\nwindow_y = int((screen_height/2) - (window_height/2))\n#format \"(w)x(h)+(x)+(y)\"\nwindow.geometry(f\"{window_width}x{window_height}+{window_x}+{window_y}\")\nwindow.mainloop()",
+        "detail": "calculator",
+        "documentation": {}
+    },
+    {
+        "label": "screen_width",
+        "kind": 5,
+        "importPath": "calculator",
+        "description": "calculator",
+        "peekOfCode": "screen_width = window.winfo_screenwidth()\nscreen_height = window.winfo_screenheight()\nwindow_x = int ((screen_width/2) - (window_width/2))\nwindow_y = int((screen_height/2) - (window_height/2))\n#format \"(w)x(h)+(x)+(y)\"\nwindow.geometry(f\"{window_width}x{window_height}+{window_x}+{window_y}\")\nwindow.mainloop()",
+        "detail": "calculator",
+        "documentation": {}
+    },
+    {
+        "label": "screen_height",
+        "kind": 5,
+        "importPath": "calculator",
+        "description": "calculator",
+        "peekOfCode": "screen_height = window.winfo_screenheight()\nwindow_x = int ((screen_width/2) - (window_width/2))\nwindow_y = int((screen_height/2) - (window_height/2))\n#format \"(w)x(h)+(x)+(y)\"\nwindow.geometry(f\"{window_width}x{window_height}+{window_x}+{window_y}\")\nwindow.mainloop()",
+        "detail": "calculator",
+        "documentation": {}
+    },
+    {
+        "label": "window_x",
+        "kind": 5,
+        "importPath": "calculator",
+        "description": "calculator",
+        "peekOfCode": "window_x = int ((screen_width/2) - (window_width/2))\nwindow_y = int((screen_height/2) - (window_height/2))\n#format \"(w)x(h)+(x)+(y)\"\nwindow.geometry(f\"{window_width}x{window_height}+{window_x}+{window_y}\")\nwindow.mainloop()",
+        "detail": "calculator",
+        "documentation": {}
+    },
+    {
+        "label": "window_y",
+        "kind": 5,
+        "importPath": "calculator",
+        "description": "calculator",
+        "peekOfCode": "window_y = int((screen_height/2) - (window_height/2))\n#format \"(w)x(h)+(x)+(y)\"\nwindow.geometry(f\"{window_width}x{window_height}+{window_x}+{window_y}\")\nwindow.mainloop()",
+        "detail": "calculator",
+        "documentation": {}
+    }
+]
